@@ -1,6 +1,13 @@
 # clifford-attractors
 A collection of experiments I conducted with Clifford Attractors
 
+## Gallery
+![01](./cliffords/cliff0.png)
+![02](./cliffords/cliff1.png)
+![03](./cliffords/cliff2.png)
+![04](./cliffords/cliff3.png)
+![05](./cliffords/cliff4.png)
+Generated with cliffords.py
 ## The Clifford Attractor
 xn+1 = sin(a yn) + c cos(a xn)
 yn+1 = sin(b xn) + d cos(b yn)
